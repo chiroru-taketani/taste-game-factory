@@ -1,0 +1,19 @@
+{
+  "name": "taste-game-factory",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "games/*"
+  ],
+  "scripts": {
+    "verify:game": "node pipeline/verify/run-verify.mjs",
+    "verify:template": "node pipeline/verify/run-verify.mjs --game games/_template",
+    "dev:template": "npm --prefix games/_template run dev"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

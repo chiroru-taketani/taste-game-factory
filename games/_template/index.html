@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PULSE RING // テンプレート</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas" width="1280" height="720"></canvas>
+
+      <header class="hud-bar">
+        <div class="hud-left">
+          <span class="hud-badge">SCORE <strong id="hud-score">0</strong></span>
+          <span class="hud-badge">COMBO <strong id="hud-combo">0</strong></span>
+          <span class="hud-badge">TIME <strong id="hud-time">45.0s</strong></span>
+        </div>
+        <button type="button" class="tgf-btn tgf-mute-btn" data-tgf-mute aria-pressed="false">
+          音声: ON
+        </button>
+      </header>
+
+      <section id="title-overlay" class="overlay">
+        <div class="panel">
+          <p class="eyebrow">TASTE GAME FACTORY // TEMPLATE</p>
+          <h1>PULSE RING</h1>
+          <p class="subtitle">リングが重なる拍に合わせて Space / クリック</p>
+          <button type="button" class="tgf-btn tgf-start-btn" data-tgf-start>
+            スタート
+          </button>
+        </div>
+      </section>
+
+      <section id="gameover-overlay" class="overlay hidden">
+        <div class="panel">
+          <p class="eyebrow">FINISH</p>
+          <h2>RESULT</h2>
+          <p class="result-score">SCORE: <strong id="final-score">0</strong></p>
+          <p class="result-sub">MAX COMBO: <strong id="final-combo">0</strong></p>
+          <button type="button" class="tgf-btn tgf-start-btn" data-tgf-restart>
+            もう一回
+          </button>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

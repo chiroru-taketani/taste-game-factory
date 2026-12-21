@@ -1,0 +1,12 @@
+{
+  "name": "@tgf/template",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  }
+}
