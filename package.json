@@ -8,7 +8,9 @@
   "scripts": {
     "verify:game": "node pipeline/verify/run-verify.mjs",
     "verify:template": "node pipeline/verify/run-verify.mjs --game games/_template",
-    "dev:template": "npm --prefix games/_template run dev"
+    "dev:template": "npm --prefix games/_template run dev",
+    "verify:gen001": "node pipeline/verify/run-verify.mjs --game games/gen-001-shadow-cut",
+    "dev:gen001": "npm --prefix games/gen-001-shadow-cut run dev"
   },
   "devDependencies": {
     "playwright": "^1.66.1",

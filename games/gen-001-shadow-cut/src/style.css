@@ -1,0 +1,260 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0a0b10;
+  color: #f4f1ea;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif;
+  user-select: none;
+}
+
+#app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+#game-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hud-bar {
+  position: absolute;
+  top: 12px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  pointer-events: none;
+  z-index: 30;
+}
+
+.hud-left {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hud-badge {
+  background: rgba(14, 17, 26, 0.92);
+  border: 2px solid #f4f1ea;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  box-shadow: 3px 3px 0 #000000;
+}
+
+.hud-badge strong {
+  color: #38bdf8;
+  margin-left: 4px;
+}
+
+.hud-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.volume-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(14, 17, 26, 0.92);
+  border: 2px solid #f4f1ea;
+  border-radius: 8px;
+  padding: 5px 10px;
+  box-shadow: 3px 3px 0 #000000;
+}
+
+.volume-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+}
+
+.tgf-volume-slider {
+  width: 84px;
+  accent-color: #38bdf8;
+  cursor: pointer;
+}
+
+.tgf-btn {
+  pointer-events: auto;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 800;
+  border: 3px solid #0a0b10;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 #000000;
+  transition: transform 80ms ease, background-color 120ms ease;
+}
+
+.tgf-btn:active {
+  transform: translate(2px, 2px);
+}
+
+.tgf-mute-btn {
+  background: #f59e0b;
+  color: #0a0b10;
+  padding: 7px 14px;
+  font-size: 13px;
+}
+
+.tgf-mute-btn[aria-pressed='true'] {
+  background: #64748b;
+  color: #f4f1ea;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(10, 11, 16, 0.68);
+  z-index: 20;
+  padding: 20px;
+}
+
+.overlay.overlay-bottom {
+  align-items: end;
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 11, 16, 0.12) 0%,
+    rgba(10, 11, 16, 0.25) 58%,
+    rgba(10, 11, 16, 0.88) 76%
+  );
+  padding-bottom: 22px;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.panel {
+  background: #121520;
+  border: 4px solid #f4f1ea;
+  border-radius: 16px;
+  padding: 32px 42px;
+  text-align: center;
+  box-shadow: 8px 8px 0 #000000;
+  max-width: 560px;
+  width: 100%;
+}
+
+.panel-compact {
+  padding: 16px 26px;
+  max-width: 680px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #38bdf8;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 44px;
+  letter-spacing: 0.06em;
+  line-height: 1.08;
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  font-size: 15px;
+  color: #cbd5e1;
+}
+
+.archive-pill {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #1e293b;
+  border: 2px solid #f59e0b;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fde68a;
+}
+
+.archive-pill.hidden {
+  display: none;
+}
+
+.tgf-start-btn {
+  background: #38bdf8;
+  color: #0a0b10;
+  padding: 12px 32px;
+  font-size: 17px;
+  letter-spacing: 0.06em;
+}
+
+.tgf-start-btn:hover {
+  background: #7dd3fc;
+}
+
+.result-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.result-header .eyebrow {
+  margin: 0;
+}
+
+.rank-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 38px;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 8px;
+  background: #f59e0b;
+  color: #0a0b10;
+  font-size: 20px;
+  font-weight: 900;
+  border: 2px solid #f4f1ea;
+}
+
+.result-metrics {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 8px;
+}
+
+.result-metrics strong {
+  color: #f4f1ea;
+  margin-left: 4px;
+}
+
+.director-quote {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-style: italic;
+  color: #fde68a;
+}
