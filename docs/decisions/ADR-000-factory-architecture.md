@@ -11,7 +11,7 @@
 ## 決定事項
 
 ### 1. Factory / Product 分離と Control / Execution Plane 分離
-- 嗜好データ・方針・スコア推移・レポート等の意思決定ログは Obsidian Vault（Control Plane）に集約し、実行コード・生成ゲーム・検証ハーネスは `/Users/chiroru/Desktop/taste-game-factory/`（Execution Plane）に分離する。
+- 嗜好データ・方針・スコア推移・レポート等の意思決定ログは Obsidian Vault（Control Plane）に集約し、実行コード・生成ゲーム・検証ハーネスは `<REPO_ROOT>/`（Execution Plane）に分離する。
 - 生成ゲームは `games/gen-XXX-<slug>/` として世代管理し、共通基盤 `pipeline/` と明確に分離する。
 
 ### 2. 技術スタック: Web (TypeScript / Vite / Canvas / Web Audio) + Playwright

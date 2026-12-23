@@ -77,7 +77,7 @@ tags:
 - プレイ画面: `artifacts/verify/gen-YYY-<slug>/02-playing.png`
 
 ```bash
-npm --prefix /Users/chiroru/Desktop/taste-game-factory/games/gen-YYY-<slug> run dev
+npm --prefix games/gen-YYY-<slug> run dev
 ```
 
 ## 7. ユーザー反応記入欄

@@ -39,6 +39,7 @@
 ## 5. Done Criteria
 
 - `docs/decisions/ADR-XXX-*.md` が Verifier による Stage 2 解釈バイアス監査（Bias Audit）を通過し、監査反映後に事前予測（Pre-Play Prediction）が封印確定されていること。
+- `games/gen-XXX-<slug>/tgf.meta.json` を作成し、`npm run build:pages` が exit 0 で通ることを確認した上で `main` へ push し、GitHub Pages アーカイブを更新すること。
 - `npm run verify:game -- --game games/gen-XXX-<slug>` が exit 0 で完了していること。
 - Gate C 評価（総合 75点以上・`NG-*` 違反 0件・Explore Probe 実装検証 PASS）が記入済みであること。
 - Verifier が別系統モデルでファイルパス・テスト実行・スクリーンショット視覚確認を実測し、サインオフしていること。

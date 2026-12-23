@@ -1,0 +1,17 @@
+{
+  "cycle": 1,
+  "generationId": "gen-001-shadow-cut",
+  "title": "SHADOW CUT // 16",
+  "subtitle": "16ビート音ハメ・シネマティック影切りアクション",
+  "date": "2026-12-23",
+  "decisionType": "新規",
+  "summary": "譜面レーンを排し、予兆音→一瞬の無音（休符）→裏拍シャッターで影を切り抜く60秒・3幕構成の反射アクション。",
+  "probes": [
+    "Probe A (HYP-01): レーンなし空間音ハメ＋無音ブレイク",
+    "Probe B (HYP-02): シネマティック緊張感トーン × 失敗時シュール演出"
+  ],
+  "prediction": { "score": 3.8, "range": "3.3–4.3" },
+  "actual": { "score": null, "note": "評価待ち" },
+  "gateC": { "score": 76, "max": 100, "ngViolations": 0 },
+  "adr": "docs/decisions/ADR-001-gen001-shadow-cut.md"
+}
