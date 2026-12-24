@@ -11,7 +11,9 @@
     "dev:template": "npm --prefix games/_template run dev",
     "verify:gen001": "node pipeline/verify/run-verify.mjs --game games/gen-001-shadow-cut",
     "dev:gen001": "npm --prefix games/gen-001-shadow-cut run dev",
-    "build:pages": "node pipeline/publish/build-pages.mjs"
+    "build:pages": "node pipeline/publish/build-pages.mjs",
+    "test:schedule": "vitest run pipeline/schedule/daily-gate.test.mjs",
+    "gate:dry-run": "node pipeline/schedule/daily-gate.mjs --config pipeline/schedule/local.config.json --dry-run"
   },
   "devDependencies": {
     "playwright": "^1.66.1",

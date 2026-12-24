@@ -1,0 +1,10 @@
+{
+  "obsidianProjectDir": "<OBSIDIAN_VAULT>/01_data/projects/taste-game-factory",
+  "repoDir": "<REPO_ROOT>",
+  "timezone": "Asia/Tokyo",
+  "quotaThresholdPercent": 30,
+  "fallbackImplementWeekday": 6,
+  "minAutoImplementIntervalDays": 6,
+  "collectModel": "flash",
+  "implementModel": "pro"
+}

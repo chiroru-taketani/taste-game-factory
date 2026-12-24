@@ -5,3 +5,6 @@ artifacts/
 .DS_Store
 *.log
 .env*
+pipeline/schedule/local.config.json
+pipeline/schedule/state.json
+pipeline/schedule/gate.log
